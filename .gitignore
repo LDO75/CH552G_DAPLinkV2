@@ -1,0 +1,5 @@
+/KEIL/Objects/
+/KEIL/Listings/
+*.uvopt
+*.uvgui.*
+*.bak

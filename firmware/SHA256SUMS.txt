@@ -1,0 +1,1 @@
+d8e6ff9d6b0acc3af019c14a94fedfa59b2907c7be05675e77ae16f0125b3a1b  CH552G_DAPLink_V2.hex

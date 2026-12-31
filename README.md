@@ -16,11 +16,11 @@
 | 异常恢复 | 加入硬件看门狗和 USB 状态检查。固件停止运行时可由看门狗复位，USB 控制器配置持续异常时会重新初始化。 |
 | 固件版本 | 增加独立版本标识 `CH552G-1.0.0`，可通过 `DAP_Info 0x09` 查询。 |
 
-## 本地候选工程的编译与烧录
+## 编译与烧录
 
 1. 安装 Keil C51，在 µVision 中打开 `KEIL/CH55x_DAPLink.uvproj`。
 2. 如目录不存在，在 `KEIL` 下创建 `Objects` 和 `Listings`，然后执行 Rebuild。
-3. 编译输出为 `KEIL/Objects/CH552G_DAPLink_V2.hex`。候选包内也提供同版本 HEX 和校验值。
+3. 编译输出为 `KEIL/Objects/CH552G_DAPLink_V2.hex`。仓库提供 [同版本 HEX](firmware/CH552G_DAPLink_V2.hex) 和 [SHA-256 校验值](firmware/SHA256SUMS.txt)。
 4. 按板卡设计让 CH552G 进入 ISP，通过 WCH 官方 ISP 工具写入 HEX。
 5. 在 Keil MDK 的调试配置中选择 CMSIS-DAP 和 SW。接目标板前核对线序、共地及 IO 电平。立创原版板的 SWD IO 为 5 V，使用其他板型时以实际硬件为准。
 
@@ -32,4 +32,4 @@ CMSIS-DAP 版本查询 `DAP_Info 0x04` 返回 `2.0.0`，固件版本查询 `DAP_
 
 ## 来源与授权
 
-保留原源码版权及许可证声明。Arm CMSIS-DAP 相关文件带有 Apache-2.0 声明。立创硬件项目页标注 GPL 3.0，关联的 Gitee 固件仓库显示未指定许可证。整套固件源码及衍生 HEX 的授权范围待上游确认。目前本仓库发布项目说明，现有 MIT 许可适用于仓库自有内容，第三方代码仍遵循各自的授权条款。
+保留原源码版权及许可证声明。Arm CMSIS-DAP 相关文件带有 Apache-2.0 声明。立创硬件项目页标注 GPL 3.0，关联的 Gitee 固件仓库显示未指定许可证。整套固件源码及衍生 HEX 的授权范围待上游确认。本仓库的 MIT 许可仅适用于维护者有权授予 MIT 许可的自有内容。第三方代码保留原版权和许可声明。
